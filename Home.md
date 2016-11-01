@@ -18,15 +18,19 @@ Dor::SearchService.solr.add(solr_doc, options) # updates the Solr index via RSol
 
 These are some of the notable gems in the stack (versions correct as of 11/1/16):
 
-- `dor-services` (5.12.0, the latest is 5.14.0):
+- [`dor-services`](https://github.com/sul-dlss/dor-services) (5.12.0, the latest is 5.14.0):
   - This holds all the application logic for converting a DOR object into a Solr document
-- `dor-workflow-service` (2.0.1, the latest is 2.1.0): used by `dor-services`
+- [`dor-workflow-service`](https://github.com/sul-dlss/dor-workflow-service) (2.0.1, the latest is 2.1.0):
+  - Used by `dor-services`
   - This is the API to our Workflow Service HTTP API
-- `ActiveFedora` (6.8.0, the latest on 6.x but the current version is 11.0.1): used by `dor-services`
+- [`ActiveFedora`](https://github.com/projecthydra/active_fedora) (6.8.0, the latest on 6.x but the current version is 11.0.1):
+  - Used by `dor-services`
   - This is the ActiveRecord-like API to objects stored in Fedora
-- `rubydora` (1.9.0, the latest is 1.9.0): used by `ActiveFedora`
-  - This is the API to Fedora's HTTP API
-- `RSolr` (1.1.2, the latest is 1.1.2 but 2.x is in pre-release): used by `dor-services`, `ActiveFedora`
+- [`rubydora`](https://github.com/projecthydra/rubydora) (1.9.0, the latest is 1.9.0):
+  - Used by `ActiveFedora`
+  - This is the API to Fedora's HTTP API -- Fedora v3 only
+- [`RSolr`](https://github.com/rsolr/rsolr) (1.1.2, the latest is 1.1.2 but 2.x is in pre-release):
+  - Used by `dor-services`, `ActiveFedora`
   - This is the API to Solr's HTTP API
-- `rails` (4.2.7.1, the latest is 5.0.0.1):
+- [`rails`](https://github.com/rails/rails) (4.2.7.1, the latest is 5.0.0.1):
   - The webapp platform
