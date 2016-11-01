@@ -1,5 +1,11 @@
 The `dor_indexing_app` is the primary API for indexing DOR objects into the DOR Index in the Solr cloud.
 
+### Architecture
+
+All incoming requests are synchronous and all DOR objects are indexing in parallel (not batched).
+
+### Reindexing
+
 The `/dor/reindex/:pid` route basically does the following:
 
 ```ruby
@@ -7,3 +13,14 @@ obj = Dor.load_instance pid # initializes an ActiveFedora Dor::Item, Dor::Collec
 solr_doc = obj.to_solr      # loads all datastreams and related objects via ActiveFedora
 Dor::SearchService.solr.add(solr_doc, options) # updates the Solr index via RSolr
 ```
+
+### Stack
+
+These are some of the notable gems in the stack (versions correct as of 11/1/16):
+
+- `dor-services` (5.12.0): This holds all the application logic for converting a DOR object into a Solr document
+- `dor-workflow-service` (2.0.1): This is the API to our Workflow Service HTTP API
+- `ActiveFedora` (6.8.0): This is the ActiveRecord-like API to objects stored in Fedora
+- `rubydora` (1.9.0): This is the API to Fedora's HTTP API
+- `RSolr` (1.1.2): This is the API to Solr's HTTP API
+- `rails` (4.2.7.1): The webapp platform
