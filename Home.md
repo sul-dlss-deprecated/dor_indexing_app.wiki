@@ -16,7 +16,7 @@ Dor::SearchService.solr.add(solr_doc, options) # updates the Solr index via RSol
 
 We have [a detailed description](https://github.com/sul-dlss/argo/wiki/Fedora-to-Solr-Indexing-Diagram) of the indexing itself. Note that that documentation addresses "bulk indexing" in great detail, which is outside the normal reindexing pipeline processes, and is used for building an index "from scratch."
 
-There is no instrumentation (i.e., benchmarking, metrics, etc.) at the sub-route level, but the logic has these 3 main parts: (a) reading the object from Fedora, (b) converting the object into a Solr document, and (c) updating the Solr index. Notably the distinction between (a) and (b) is blured due to the "lazy loading" approach that ActiveFedora uses to load all the datastreams for a given object.
+We have logging for the time taken by each API call to `/dor/reindex/:pid`. There is no instrumentation (i.e., benchmarking, metrics, etc.) at the sub-route level, however, but the logic has these 3 main parts: (a) reading the object from Fedora, (b) converting the object into a Solr document, and (c) updating the Solr index. Notably the distinction between (a) and (b) is blured due to the "lazy loading" approach that ActiveFedora uses to load all the datastreams for a given object.
 
 ### Stack
 
