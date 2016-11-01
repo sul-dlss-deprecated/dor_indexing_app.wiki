@@ -1,6 +1,6 @@
 The following log output shows the actions taken during the (a) read object and (b) convert to Solr document phases. 
 
-This is a random DOR item in production using a common-accessioning console:
+This is a random DOR item in production using a common-accessioning console -- it takes a total of ~13 seconds to do (a) and (b) together:
 
 ```
 [7] pry(main)> item = nil; Benchmark.measure { item = Dor.load_instance('druid:bb021tj7970') }
