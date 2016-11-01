@@ -14,6 +14,8 @@ solr_doc = obj.to_solr      # loads all datastreams and related objects via Acti
 Dor::SearchService.solr.add(solr_doc, options) # updates the Solr index via RSolr
 ```
 
+We have [a detailed description](https://github.com/sul-dlss/argo/wiki/Fedora-to-Solr-Indexing-Diagram) of the indexing itself.
+
 There is no instrumentation (i.e., benchmarking, metrics, etc.) at the sub-route level, but the logic has these 3 main parts: (a) reading the object from Fedora, (b) converting the object into a Solr document, and (c) updating the Solr index. Notably the distinction between (a) and (b) is blured due to the "lazy loading" approach that ActiveFedora uses to load all the datastreams for a given object.
 
 ### Stack
