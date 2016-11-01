@@ -1,1 +1,1 @@
-Welcome to the dor_indexing_app wiki!
+The `dor_indexing_app` is the primary API for indexing DOR objects into the DOR Index in the Solr cloud.
