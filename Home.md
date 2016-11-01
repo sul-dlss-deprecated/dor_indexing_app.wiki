@@ -2,7 +2,7 @@ The `dor_indexing_app` is the primary API for indexing DOR objects into the DOR 
 
 ### Architecture
 
-All incoming requests are synchronous and all DOR objects are indexing in parallel (not batched).
+All incoming requests are synchronous and all DOR objects are indexed in parallel (i.e., not batched).
 
 ### Reindexing
 
