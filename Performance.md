@@ -30,6 +30,12 @@ For a random hour during the 11/1 afternoon, dor-indexing-app processed 1,782 re
    4 yz335ww8221
 ```
 
+The source of these requests is ActiveMQ, a java message broker. Here's an example request:
+
+```
+"GET /dor/reindex/druid:ht613wb4564?commitWithin=10000 HTTP/1.1" 200 48 "-" "Apache-HttpClient/4.3.6 (java 1.5)"
+```
+
 ### Time to read and convert a `Dor::Item` to a Solr document from within dor-indexing-app
 
 This is a random DOR item in production using a common-accessioning console -- it takes a total of ~13 seconds to do (a) and (b) together, and it reads all or part of 9 objects from Fedora, as well as information from the workflow service, for indexing the `druid:bb021tj7970` object:
