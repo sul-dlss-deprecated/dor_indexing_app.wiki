@@ -1,7 +1,7 @@
 ### Time to read and convert a `Dor::Item` to a Solr document
 
 
-This is a random DOR item in production using a common-accessioning console -- it takes a total of ~13 seconds to do (a) and (b) together, and it reads all or part of 9 objects for indexing the `druid:bb021tj7970` object:
+This is a random DOR item in production using a common-accessioning console -- it takes a total of ~13 seconds to do (a) and (b) together, and it reads all or part of 9 objects from Fedora, as well as information from the workflow service, for indexing the `druid:bb021tj7970` object:
 
 Object | Type | Title
 ------ | ---- | -----
