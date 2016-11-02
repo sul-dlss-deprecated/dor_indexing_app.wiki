@@ -164,3 +164,26 @@ D, [2016-11-01T12:48:04.134106 #29163] DEBUG -- : Loaded datastream content drui
  @total=7.06,
  @utime=6.68>
 ```
+
+### HTTP Traffic to read a single item from Fedora
+
+Below is an example of the HTTP GET requests made to Fedora a `Dor::Item` via `ActiveRecord` and calling `.to_solr` -- there are 16 GET calls:
+
+```
+hs309xt0215?format=xml
+hs309xt0215/datastreams?profiles=true&format=xml
+hs309xt0215/datastreams/identityMetadata?format=xml
+hs309xt0215/datastreams/workflows?format=xml
+hs309xt0215/datastreams/RELS-EXT/content
+hs309xt0215/datastreams/contentMetadata?format=xml
+hs309xt0215/datastreams/rightsMetadata?format=xml
+hs309xt0215/datastreams/descMetadata?format=xml
+hs309xt0215/datastreams/provenanceMetadata?format=xml
+hs309xt0215/datastreams/technicalMetadata?format=xml
+hs309xt0215/datastreams/versionMetadata?format=xml
+hs309xt0215/datastreams/geoMetadata?format=xml
+hs309xt0215/datastreams/embargoMetadata?format=xml
+hs309xt0215/datastreams/DC/content
+hs309xt0215/datastreams/events/content
+hs309xt0215/datastreams/embargoMetadata/content
+```
