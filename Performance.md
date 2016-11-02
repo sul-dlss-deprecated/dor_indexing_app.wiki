@@ -2,7 +2,19 @@
 
 The following log output shows the actions taken during the (a) read object and (b) convert to Solr document phases. 
 
-This is a random DOR item in production using a common-accessioning console -- it takes a total of ~13 seconds to do (a) and (b) together:
+This is a random DOR item in production using a common-accessioning console -- it takes a total of ~13 seconds to do (a) and (b) together, and it reads all or part of 9 objects:
+
+```
+druid:bb021tj7970
+druid:bb163sd6279
+druid:nb274zx7788
+druid:rs056hz6024
+druid:sq161jk2248
+druid:tm388wy6148
+druid:xh235dd9059
+druid:yp220bx1022
+druid:yt984hn7118
+```
 
 ```
 [7] pry(main)> item = nil; Benchmark.measure { item = Dor.load_instance('druid:bb021tj7970') }
