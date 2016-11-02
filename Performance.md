@@ -4,17 +4,18 @@ The following log output shows the actions taken during the (a) read object and 
 
 This is a random DOR item in production using a common-accessioning console -- it takes a total of ~13 seconds to do (a) and (b) together, and it reads all or part of 9 objects for indexing the `druid:bb021tj7970` object:
 
-```
-druid:bb021tj7970
-druid:bb163sd6279
-druid:nb274zx7788
-druid:rs056hz6024
-druid:sq161jk2248
-druid:tm388wy6148
-druid:xh235dd9059
-druid:yp220bx1022
-druid:yt984hn7118
-```
+Object | Type | Title
+------ | ---- | -----
+druid:bb021tj7970 | Item | A New Map of Pennsylvania. (inset) Profile of the Pennsylvania Canal. -- Pennsylvania.: H.S. Tanner, Philadelphia, 1836
+druid:bb163sd6279 | Workflow | DOR sdrIngestWF
+druid:nb274zx7788 | Workflow | DOR disseminationWF
+druid:rs056hz6024 | Workflow | assemblyWF
+druid:sq161jk2248 | AdminPolicy | David Rumsey Map Collection
+druid:tm388wy6148 | Workflow | DOR accessionWF
+druid:xh235dd9059 | Collection | David Rumsey Map Collection at Stanford University Libraries
+druid:yp220bx1022 | Workflow | versioningWF
+druid:yt984hn7118 | Workflow | disseminationWF
+
 
 ```
 [7] pry(main)> item = nil; Benchmark.measure { item = Dor.load_instance('druid:bb021tj7970') }
