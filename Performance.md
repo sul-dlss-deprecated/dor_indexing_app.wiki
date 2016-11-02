@@ -210,6 +210,38 @@ GET /workflow/dor/objects/druid:hs309xt0215/lifecycle HTTP/1.1" 200 122
 GET /workflow/dor/objects/druid:hs309xt0215/lifecycle HTTP/1.1" 200 122
 ```
 
+### HTTP Traffic to dor-indexing-app
+
+For a random hour during the 11/1 afternoon, dor-indexing-app processed 1,782 reindexing requests for 370 distinct objects. Here's the top items it processed in terms of possible duplicates (times reindexed + druid):
+
+```
+  40 zb517bz8641
+  40 kc397mg3263
+  40 jy979mg9266
+  38 vc197fb5252
+  38 jf519vq4315
+  37 wq896fg8130
+  37 mp901fy8921
+  37 df769cg5221
+  36 px101cw4044
+  36 nb762gg9557
+  36 jy372gr6295
+  36 gj345wc9551
+  35 wv318qh5607
+  35 ty511cf0931
+  35 rm918rr7513
+  35 dy463mm0466
+  35 bj405rb0597
+   4 zv569jd5812
+   4 zs646rk3069
+   4 zp751sr6861
+   4 zm810wk7845
+   4 zd114bn3119
+   4 yz752wq7127
+   4 yz372yd3728
+   4 yz335ww8221
+```
+
 ### ActiveMQ traffic from Fedora
 
 TBD
