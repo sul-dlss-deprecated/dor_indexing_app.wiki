@@ -1,4 +1,4 @@
-### Single Item load and conversion
+### Time to read and convert a `Dor::Item` to a Solr document
 
 The following log output shows the actions taken during the (a) read object and (b) convert to Solr document phases. 
 
