@@ -216,7 +216,7 @@ TBD
 
 ### ActiveMQ traffic from Workflow service
 
-Here is a snapshot of the outbound update messages from ~45 minutes from the production workflow service:
+Here is a snapshot of the outbound update messages from ~45 minutes from the production workflow service (20 messages for 17 objects):
 
 ```
 druid:hs309xt0215
