@@ -2,5 +2,5 @@ There is an `/is_it_working` route that is monitored by Nagios by both the IT lo
 
 It does two checks:
 
-1. Fedora connectivity (establishes a connection and pings)
-2. Solr connectivity (establishes a connection and pings)
+1. Fedora connectivity (establishes a connection to verify it can connect, then loads the profile for the repository).
+2. Solr connectivity (establishes a connection and pings the `admin/ping` route)
