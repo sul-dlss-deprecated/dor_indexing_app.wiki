@@ -53,7 +53,7 @@ druid:yp220bx1022 | Workflow | versioningWF
 druid:yt984hn7118 | Workflow | disseminationWF
 
 
-The following log output shows the actions taken during the (a) read object and (b) convert to Solr document phases. The times are (a) real 1.38s and utime=0.86, and (b) real 11.55s utime 6.68.
+The following log output shows the actions taken during the (a) read object and (b) convert to Solr document phases. The times are (a) real 1.38s and utime 0.86, and (b) real 11.55s utime 6.68.
 
 ```
 [7] pry(main)> item = nil; Benchmark.measure { item = Dor.load_instance('druid:bb021tj7970') }
