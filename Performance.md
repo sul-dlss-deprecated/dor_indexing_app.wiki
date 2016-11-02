@@ -1,6 +1,5 @@
 ### Time to read and convert a `Dor::Item` to a Solr document
 
-The following log output shows the actions taken during the (a) read object and (b) convert to Solr document phases. 
 
 This is a random DOR item in production using a common-accessioning console -- it takes a total of ~13 seconds to do (a) and (b) together, and it reads all or part of 9 objects for indexing the `druid:bb021tj7970` object:
 
@@ -16,6 +15,8 @@ druid:tm388wy6148 | Workflow | DOR accessionWF
 druid:yp220bx1022 | Workflow | versioningWF
 druid:yt984hn7118 | Workflow | disseminationWF
 
+
+The following log output shows the actions taken during the (a) read object and (b) convert to Solr document phases. 
 
 ```
 [7] pry(main)> item = nil; Benchmark.measure { item = Dor.load_instance('druid:bb021tj7970') }
