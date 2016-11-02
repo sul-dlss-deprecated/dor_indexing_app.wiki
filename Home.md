@@ -47,5 +47,8 @@ These are some of the notable gems in the stack (versions correct as of 11/1/16)
 - [`RSolr`](https://github.com/rsolr/rsolr) (1.1.2, the latest is 1.1.2 but 2.x is in pre-release):
   - Used by `dor-services`, `ActiveFedora` to query and index Solr documents
   - This is the API to Solr's HTTP API
+- [`rest-client`](https://github.com/rest-client/rest-client) (2.0.0, the latest in 2.0.0):
+  - Used by several gems for HTTP request/response processing
+  - This is an HTTP client gem
 - [`rails`](https://github.com/rails/rails) (4.2.7.1, the latest is 5.0.0.1):
   - The webapp platform
