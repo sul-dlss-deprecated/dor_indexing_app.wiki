@@ -6,13 +6,13 @@ This is a random DOR item in production using a common-accessioning console -- i
 
 Object | Type | Title
 ------ | ---- | -----
-druid:bb021tj7970 | Item | A New Map of Pennsylvania. (inset) Profile of the Pennsylvania Canal. -- Pennsylvania.: H.S. Tanner, Philadelphia, 1836
+[druid:bb021tj7970](https://purl.stanford.edu/bb021tj7970) | Item | A New Map of Pennsylvania. (inset) Profile of the Pennsylvania Canal. -- Pennsylvania.: H.S. Tanner, Philadelphia, 1836
 druid:bb163sd6279 | Workflow | DOR sdrIngestWF
 druid:nb274zx7788 | Workflow | DOR disseminationWF
 druid:rs056hz6024 | Workflow | assemblyWF
 druid:sq161jk2248 | AdminPolicy | David Rumsey Map Collection
 druid:tm388wy6148 | Workflow | DOR accessionWF
-druid:xh235dd9059 | Collection | David Rumsey Map Collection at Stanford University Libraries
+[druid:xh235dd9059](https://purl.stanford.edu/xh235dd9059) | Collection | David Rumsey Map Collection at Stanford University Libraries
 druid:yp220bx1022 | Workflow | versioningWF
 druid:yt984hn7118 | Workflow | disseminationWF
 
