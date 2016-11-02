@@ -2,7 +2,10 @@ The `dor_indexing_app` is the primary API for indexing DOR objects into the DOR 
 
 ### Architecture
 
-All incoming requests are synchronous and all DOR objects are indexed in parallel (i.e., not batched).
+- All incoming requests are synchronous (i.e., blocks until finished)
+- All DOR objects are indexed in parallel (i.e., not batched).
+- All DOR objects are read from Fedora and the Workflow service
+- All Solr documents are written to the Solr cloud
 
 ![](https://raw.githubusercontent.com/wiki/sul-dlss/dor_indexing_app/dor-indexing.png)
 
