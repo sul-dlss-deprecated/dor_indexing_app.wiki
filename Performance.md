@@ -179,7 +179,7 @@ D, [2016-11-01T12:48:04.134106 #29163] DEBUG -- : Loaded datastream content drui
  @utime=6.68>
 ```
 
-### HTTP Traffic to read a single item from Fedora
+### HTTP Traffic to read a `Dor::Item` from Fedora
 
 Below is an example of the HTTP GET requests made to Fedora a `Dor::Item` via `ActiveRecord` and calling `.to_solr` -- there are 16 GET calls:
 
@@ -200,6 +200,14 @@ hs309xt0215/datastreams/embargoMetadata?format=xml
 hs309xt0215/datastreams/DC/content
 hs309xt0215/datastreams/events/content
 hs309xt0215/datastreams/embargoMetadata/content
+```
+
+### HTTP Traffic to read a single `Dor::Item` from the Workflow Service
+
+```
+GET /workflow/dor/objects/druid:hs309xt0215/workflows/ HTTP/1.1" 200 1884
+GET /workflow/dor/objects/druid:hs309xt0215/lifecycle HTTP/1.1" 200 122
+GET /workflow/dor/objects/druid:hs309xt0215/lifecycle HTTP/1.1" 200 122
 ```
 
 ### ActiveMQ traffic from Workflow service
