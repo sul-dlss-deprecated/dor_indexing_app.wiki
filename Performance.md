@@ -201,3 +201,30 @@ hs309xt0215/datastreams/DC/content
 hs309xt0215/datastreams/events/content
 hs309xt0215/datastreams/embargoMetadata/content
 ```
+
+### ActiveMQ traffic from Workflow service
+
+Here is a snapshot of the outbound update messages from ~45 minutes from the production workflow service:
+
+```
+druid:hs309xt0215
+druid:hs309xt0215
+druid:hs309xt0215
+druid:kh379rr6180
+druid:jn398tk0439
+druid:nz716yf0097
+druid:fg261yb9612
+druid:bk560pg8201
+druid:cf558zv1957
+druid:km409rc0851
+druid:nf483fx5396
+druid:qk306hh1567
+druid:rz920tb9915
+druid:tb213bx7240
+druid:tx955qf2470
+druid:wt877mk7756
+druid:zw407ty0272
+druid:jr137vy7651
+druid:jr137vy7651
+druid:cs723xp2463
+```
