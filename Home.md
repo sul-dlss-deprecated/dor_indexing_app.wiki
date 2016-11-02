@@ -4,7 +4,7 @@ The `dor_indexing_app` is the primary API for indexing DOR objects into the DOR 
 
 All incoming requests are synchronous and all DOR objects are indexed in parallel (i.e., not batched).
 
-![](images/dor-indexing.png)
+![](../images/dor-indexing.png)
 
 ### Reindexing
 
