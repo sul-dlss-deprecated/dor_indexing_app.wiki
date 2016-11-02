@@ -11,7 +11,7 @@ The `dor_indexing_app` is the primary API for indexing DOR objects into the DOR 
 
 ### Reindexing
 
-The `/dor/reindex/:pid` route basically does the following:
+The `/dor/reindex/:pid` route (see [API documentation](https://github.com/sul-dlss/dor_indexing_app/blob/master/README.md#reindexing-api)) basically does the following:
 
 ```ruby
 obj = Dor.load_instance pid # initializes an ActiveFedora Dor::Item, Dor::Collection, Dor::AdminPolicyObject
