@@ -1,6 +1,6 @@
 ### New Relic
 
-We have New Relic performance metrics enabled in stage and production. Visit the [dashboard analytics](https://rpm.newrelic.com/accounts/907124/applications/28085318).
+We have New Relic performance metrics enabled in stage and production. Visit the [dashboard analytics](https://rpm.newrelic.com/accounts/907124/applications/28085318). Briefly, it shows heavy traffic between dor-indexing-app and Fedora, and that the average reindex request takes about 9 seconds.
 
 ### HTTP Traffic to dor-indexing-app
 
