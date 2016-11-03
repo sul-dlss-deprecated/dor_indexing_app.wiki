@@ -1,3 +1,7 @@
+### New Relic
+
+We have New Relic performance metrics enabled in stage and production. Visit the [dashboard analytics](https://rpm.newrelic.com/accounts/907124/applications/28085318).
+
 ### HTTP Traffic to dor-indexing-app
 
 For a random hour during the 11/1 afternoon, dor-indexing-app processed 1,782 reindexing requests for 370 distinct objects. Here's the top items it processed in terms of possible duplicates (times reindexed + druid):
