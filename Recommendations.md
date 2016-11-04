@@ -11,3 +11,7 @@ We have ~30+ requests to Fedora for *each* `/dor/reindex/:pid` transaction, but 
 ### Extract reindexing code from Argo
 
 Argo has its own `/dor/reindex/:pid` route that calls `dor-services`, etc. We couuld implement the work of that route to use an HTTP GET on `dor-indexing-app`'s `/dor/reindex/:pid` to consolidate our code and streamline performance analysis (i.e., ensure all reindexing is going through the same process).
+
+### Reduce duplication in pipeline
+
+When objects are active in the workflows, they change frequently. We could research whether our de-duplication of update messages are being collapsed effectively. That is, if messages are occuring in such rapid succession, then it may be that we can consider some messages "duplicates" if the queue is slow.
