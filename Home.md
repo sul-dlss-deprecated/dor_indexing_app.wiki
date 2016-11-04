@@ -29,6 +29,13 @@ We have logging for the time taken by each API call to `/dor/reindex/:pid`. Ther
 
 Notably the distinction between (a) and (b) is blured due to the "lazy loading" approach that ActiveFedora uses to load all the datastreams for a given object. You can view a [sample Solr document](https://argo.stanford.edu/catalog/druid:bb021tj7970.json) for an object by adding "`.json`" to the end of the Argo object view page, e.g., `https://argo.stanford.edu/catalog/druid:bb021tj7970.json`
 
+### Messaging
+
+The `dor_indexing_app`'s incoming traffic is solely from an ActiveMQ consumer. Fedora sends ActiveMQ messages on every write to an object to the `fedora.apim.update` topic, as does the Workflow Service on every change in status. 
+
+There is a single consumer of those messages that translates them into GET requests on `/dor/reindex/:pid`. 
+You can see in the ActiveMQ [configuration](https://github.com/sul-dlss/dor-camel-routes/blob/master/deploy/edu_stanford_dor-indexing-app-prod.indexing.xml) that the [`fedora.apim.update` topic is consumed](https://github.com/sul-dlss/dor-camel-routes/blob/master/deploy/apim_routing.xml) by doing a reindexing API call to dor-indexing-app.
+
 ### Stack
 
 These are some of the notable gems in the stack (versions correct as of 11/1/16):
