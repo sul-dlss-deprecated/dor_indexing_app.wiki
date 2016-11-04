@@ -254,8 +254,6 @@ GET /workflow/dor/objects/druid:hs309xt0215/lifecycle HTTP/1.1" 200 122
 
 ### ActiveMQ traffic from Fedora
 
-Fedora sends ActiveMQ messages on every read/write to an object. You can see in the [configuration](https://github.com/sul-dlss/dor-camel-routes/blob/master/deploy/edu_stanford_dor-indexing-app-prod.indexing.xml) that the [`fedora.apim.update` topic is consumed](https://github.com/sul-dlss/dor-camel-routes/blob/master/deploy/apim_routing.xml) by doing a reindexing API call to dor-indexing-app.
-
 In production, over the last 2 days (11/1-2), we're seeing the following average throughput:
 
 - `fedora.apim.update` is getting ~500 messages/hour on the "a" ActiveMQ node. These are all forwarded to the reindexing queue -- specifically, the `VirtualTopic.${headers.DorHost}.object.changed` topic.
