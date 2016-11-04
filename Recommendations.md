@@ -7,3 +7,7 @@ A majority of the objects being fetched from `/dor/reindex/:pid` are actually `D
 ### Reuse connections for Fedora HTTP client
 
 We have ~30+ requests to Fedora for *each* `/dor/reindex/:pid` transaction, but we are not using "Keep-Alive" connections to Fedora (need to double check this in `rubydora`). We could implement to persistent connections and connection caching.
+
+### Extract reindexing code from Argo
+
+Argo has its own `/dor/reindex/:pid` route that calls `dor-services`, etc. We couuld implement the work of that route to use an HTTP GET on `dor-indexing-app`'s `/dor/reindex/:pid` to consolidate our code and streamline performance analysis (i.e., ensure all reindexing is going through the same process).
