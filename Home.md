@@ -36,7 +36,7 @@ The `dor_indexing_app`'s incoming traffic is solely from an ActiveMQ consumer. F
 There is a single consumer of those messages that translates them into GET requests on `/dor/reindex/:pid`. 
 You can see in the ActiveMQ [configuration](https://github.com/sul-dlss/dor-camel-routes/blob/master/deploy/edu_stanford_dor-indexing-app-prod.indexing.xml) that the [`fedora.apim.update` topic is consumed](https://github.com/sul-dlss/dor-camel-routes/blob/master/deploy/apim_routing.xml) by doing a reindexing API call to dor-indexing-app.
 
-Note that we have two ActiveMQ brokers running (and "a" and a "b" node) and they are not actively load balanced but are in place for failover. That is, if sending a message to the "a" node fails, then the messsage is sent to the "b" node. This is configured in the Fedora and Workflow Service ActiveMQ configuration files.
+Note that we have two ActiveMQ brokers running (and "a" and a "b" node) and they are not actively load balanced but are [configured for failover](https://github.com/sul-dlss/puppet/blob/085fd12b0ac0b10b2860bfac8563129d15120762/hieradata/project/dor.eyaml#L16). That is, if sending a message to the "a" node fails, then the messsage is sent to the "b" node. This is configured in the Fedora and Workflow Service ActiveMQ configuration files.
 
 ### Stack
 
