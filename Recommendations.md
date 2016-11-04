@@ -1,4 +1,4 @@
-This is a list of recommendation for development we could do to improve performance and/or stability. They are currently _**not in any order**_, and they are all dependant on implementing monitoring before we deploy these improvements.
+This page contains a list of **DRAFT** recommendation for development we could do to improve performance and/or stability. They are currently _**NOT IN ANY ORDER**_, and our goal is to use them to prompt discussion. Note that they are all dependent on implementing monitoring, as we want to a baseline before we deploy any improvements.
 
 ### Cache `Dor::Workflow` objects
 
