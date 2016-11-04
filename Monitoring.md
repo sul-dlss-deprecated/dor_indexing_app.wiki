@@ -14,7 +14,7 @@ TBD
 
 ### DORIndexingApp
 
-There is an `/is_it_working` route that is monitored by Nagios by both the IT load balancer (for verifying that the node is working?) and our Nagios (old version?).
+There is an `/is_it_working` route (OkComputer-based routes are pending) that is monitored by Nagios by both the IT load balancer (for verifying that the node is working?) and our Nagios (old version?).
 
 It does two checks:
 
