@@ -31,7 +31,7 @@ Notably the distinction between (a) and (b) is blured due to the "lazy loading" 
 
 ### Messaging
 
-The `dor_indexing_app`'s incoming traffic is solely from an ActiveMQ consumer. Fedora sends ActiveMQ messages on every write to an object to the `fedora.apim.update` topic, as does the Workflow Service on [every change in status](https://github.com/sul-dlss/workflow-service/blob/d828468070c0c3d4340cede2639d558de031f92c/src/edu/stanford/sulair/dlss/dor/service/WorkflowServiceImpl.java#L50-L57). 
+The `dor_indexing_app`'s incoming traffic is solely from an ActiveMQ consumer. Fedora sends ActiveMQ messages on every write to an object to the [`fedora.apim.update` topic](https://github.com/sul-dlss/puppet/blob/production/modules/fedora/templates/fedora_installer_properties.erb#L17-L18), as does the Workflow Service on [every change in status](https://github.com/sul-dlss/workflow-service/blob/d828468070c0c3d4340cede2639d558de031f92c/src/edu/stanford/sulair/dlss/dor/service/WorkflowServiceImpl.java#L50-L57). 
 
 There is a single consumer of those messages that translates them into GET requests on `/dor/reindex/:pid`. 
 You can see in the ActiveMQ [configuration](https://github.com/sul-dlss/dor-camel-routes/blob/master/deploy/edu_stanford_dor-indexing-app-prod.indexing.xml) that the [`fedora.apim.update` topic is consumed](https://github.com/sul-dlss/dor-camel-routes/blob/master/deploy/apim_routing.xml) by doing a reindexing API call to dor-indexing-app.
