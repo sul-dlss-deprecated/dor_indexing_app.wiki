@@ -4,6 +4,8 @@ This page contains a list of **DRAFT** recommendation for development we could d
 
 A majority of the objects being fetched from `/dor/reindex/:pid` are actually `Dor::Workflow` objects which very rarely change. We could cache these within the `Dor.load_instance` method.
 
+(cache collection and APO titles since they are looked up for every object? lynn)
+
 ### Reuse connections for Fedora HTTP client
 
 We have ~30+ requests to Fedora for *each* `/dor/reindex/:pid` transaction, but we are not using "Keep-Alive" connections to Fedora (need to double check this in `rubydora`). We could implement to persistent connections and connection caching.
