@@ -10,7 +10,7 @@ We have ~30+ requests to Fedora for *each* `/dor/reindex/:pid` transaction, but 
 
 ### Extract reindexing code from Argo
 
-Argo has its own `/dor/reindex/:pid` route that calls `dor-services`, etc. We couuld implement the work of that route to use an HTTP GET on `dor-indexing-app`'s `/dor/reindex/:pid` to consolidate our code and streamline performance analysis (i.e., ensure all reindexing is going through the same process).
+Argo has its own `/dor/reindex/:pid` route that calls `dor-services`, etc. It's currently used for Bulk Reindexing and the Reindex blue button in the Argo UI. We could implement the internals of that route to use an HTTP GET on `dor-indexing-app`'s `/dor/reindex/:pid` to consolidate our code and streamline performance analysis (i.e., ensure _all_ reindexing is going through the same process).
 
 ### Reduce duplication in pipeline
 
