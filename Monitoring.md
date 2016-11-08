@@ -16,7 +16,7 @@ TBD
 
 TBD
 
-### DORIndexingApp
+### `dor_indexing_app`
 
 #### In development
 
