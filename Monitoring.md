@@ -1,4 +1,4 @@
-We have 4 main systems that need monitoring.
+We have 4 main systems that need monitoring. We also want some support for monitoring performance and throughput.
 
 ### SulMQ
 
@@ -18,11 +18,21 @@ TBD
 
 ### DORIndexingApp
 
-There is an `/is_it_working` route (OkComputer-based routes are pending) that is monitored by Nagios by both the IT load balancer (for verifying that the node is working?) and our Nagios (old version?).
+#### In development
+
+There are the following monitoring routes for the application:
+
+- `/status/default` simply pings the rails app
+- `/status/version` simply echos the version number of the deployed app
+- `/status/external-fedora` retrieves the repository description from DOR
+- `/status/external-solr` pings the specific Solr core in the Solr cloud
+
+#### In production as of (11/8)
+
+There is an `/is_it_working` route that is monitored by Nagios by both the IT load balancer and our Nagios (old version?).
 
 It does two checks:
 
 1. Fedora connectivity (establishes a connection to verify it can connect, then loads the profile for the repository).
 2. Solr connectivity (establishes a connection and pings the `admin/ping` route)
 
-We also want some support for monitoring performance and throughput.
