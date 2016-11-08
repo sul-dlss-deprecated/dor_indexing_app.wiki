@@ -16,7 +16,7 @@ As of 11/8, there's only system-level monitoring (e.g., free disk space) for Fed
 
 ### Workflow Service
 
-As of 11/8, there's no monitoring at all for the Workflow Service or its database (that I can find).
+As of 11/8, there's a workflow queue query we send via old nagios for monitoring.
 
 ### `dor_indexing_app`
 
