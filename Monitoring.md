@@ -28,6 +28,7 @@ There are the following monitoring routes for the application:
 - `/status/version` simply echos the version number of the deployed app
 - `/status/external-fedora` retrieves the repository description from DOR
 - `/status/external-solr` pings the specific Solr core in the Solr cloud
+- `/status/external-queue-size` retrieves the incoming queue size from ActiveMQ message broker
 
 #### In production as of (11/8)
 
