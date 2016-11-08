@@ -2,7 +2,7 @@ We have 4 main systems that need monitoring. We also want some support for monit
 
 ### SulMQ
 
-TBD
+As of 11/8, there's system-level monitoring and app-level for the homepage ("`/`"). We'd like a better app-level monitoring endpoint.
 
 ### SulSolr
 
