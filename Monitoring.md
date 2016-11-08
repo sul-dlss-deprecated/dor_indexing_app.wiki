@@ -1,4 +1,4 @@
-We have 4 main systems that need monitoring. We also want some support for monitoring performance and throughput.
+We have the following systems that need monitoring. Note that we also want some support for monitoring performance and throughput.
 
 ### SulMQ
 
