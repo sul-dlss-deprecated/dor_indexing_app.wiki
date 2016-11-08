@@ -6,7 +6,7 @@ TBD
 
 ### SulSolr
 
-TBD
+As of 11/8, there's system-level and app-level monitoring for the Sul Solr Cloud -- there's a `_healthcheck` core that we do a ping on.
 
 ### DOR
 
