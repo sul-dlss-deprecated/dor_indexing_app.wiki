@@ -8,6 +8,8 @@ As of 11/8, there's system-level monitoring and app-level for the homepage ("`/`
 
 As of 11/8, there's system-level and app-level monitoring for the Sul Solr Cloud -- there's a `_healthcheck` core that we do a ping on.
 
+For `dor_indexing_app`, however, we need to do app-level monitoring on the DOR Solr core (see below).
+
 ### DOR
 
 As of 11/8, there's only system-level monitoring (e.g., free disk space) for Fedora.
