@@ -10,7 +10,7 @@ TBD
 
 ### DOR
 
-TBD
+As of 11/8, there's only system-level monitoring (e.g., free disk space) for Fedora.
 
 ### Workflow Service
 
