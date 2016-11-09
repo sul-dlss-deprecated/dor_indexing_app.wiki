@@ -76,5 +76,5 @@ These are some of the notable gems in the stack (versions correct as of 11/9/16)
 
 - Fedora (for reading)
 - Workflow Service (for reading)
-- Solr (for writing)
-- ActiveMQ (for incoming traffic)
+- Solr (for writing, although it apparently uses a read/query too)
+- ActiveMQ (generates incoming traffic)
