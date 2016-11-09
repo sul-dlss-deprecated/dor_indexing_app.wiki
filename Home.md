@@ -44,6 +44,8 @@ There are ActiveMQ dashboards available at `/activemqweb/` and `/hawtio/`.
 
 ### Stack
 
+#### Gems
+
 These are some of the notable gems in the stack (versions correct as of 11/1/16):
 
 - [`dor-services`](https://github.com/sul-dlss/dor-services) (5.12.0, the latest is 5.14.0):
@@ -65,3 +67,9 @@ These are some of the notable gems in the stack (versions correct as of 11/1/16)
   - This is an HTTP client gem
 - [`rails`](https://github.com/rails/rails) (4.2.7.1, the latest is 5.0.0.1):
   - The webapp platform
+
+#### External services
+
+- Fedora
+- Solr
+- Workflow Service
