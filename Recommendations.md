@@ -17,3 +17,7 @@ Argo has its own `/dor/reindex/:pid` route that calls `dor-services`, etc. It's 
 ### Reduce duplication in pipeline
 
 When objects are active in the workflows, they change frequently. We could research whether our de-duplication of update messages are being collapsed effectively. That is, if messages are occuring in such rapid succession, then it may be that we can consider some messages "duplicates" if the queue is slow.
+
+### Relocating workflow-service off of lyberservices
+
+This may improve performance and reduce confusion as so many services on lyberservices.
