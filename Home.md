@@ -74,6 +74,7 @@ These are some of the notable gems in the stack (versions correct as of 11/9/16)
 
 #### External services
 
-- Fedora
-- Solr
-- Workflow Service
+- Fedora (for reading)
+- Workflow Service (for reading)
+- Solr (for writing)
+- ActiveMQ (for incoming traffic)
