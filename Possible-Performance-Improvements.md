@@ -20,4 +20,4 @@ When objects are active in the workflows, they change frequently. We could resea
 
 ### Relocating workflow-service off of lyberservices
 
-This may improve performance and reduce confusion as so many services on lyberservices.
+This may improve performance and reduce confusion as so many services are deployed on lyberservices.
