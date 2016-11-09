@@ -40,6 +40,8 @@ The `fedora.apim.update` topic also receives delete object messages (called [`pu
 
 Note that we have two ActiveMQ brokers running (and "a" and a "b" node) and they are not actively load balanced but are [configured for failover](https://github.com/sul-dlss/puppet/blob/085fd12b0ac0b10b2860bfac8563129d15120762/hieradata/project/dor.eyaml#L16). That is, if sending a message to the "a" node fails, then the messsage is sent to the "b" node. This is configured in the Fedora and Workflow Service ActiveMQ configuration files.
 
+There are ActiveMQ dashboards available at `/activemqweb/` and `/hawtio/`.
+
 ### Stack
 
 These are some of the notable gems in the stack (versions correct as of 11/1/16):
