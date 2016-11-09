@@ -26,4 +26,4 @@ This may improve performance and reduce confusion as so many services are deploy
 
 ### Remove the Solr GET operation
 
-The `to_solr` method currently _queries_ Solr while it's building the Solr document. This adds an additional external service to the pipeline that might be replaced with data already in the ActiveFedora object.
+The `to_solr` method currently _queries_ Solr while it's building the Solr document (need to verify exactly where it makes the query). This adds an additional external service to the pipeline that might be replaced with data already in the ActiveFedora object.
