@@ -22,7 +22,7 @@ When objects are active in the workflows, they change frequently. We could resea
 
 ### Relocating workflow-service off of lyberservices
 
-This may improve performance and reduce confusion as so many services are deployed on lyberservices.
+This may improve performance and reduce confusion as so many services are deployed on lyberservices. Currently, roughly 95% of the traffic on the lyberservices' web server is from the workflow service.
 
 ### Remove the Solr GET operation
 
