@@ -23,3 +23,7 @@ When objects are active in the workflows, they change frequently. We could resea
 ### Relocating workflow-service off of lyberservices
 
 This may improve performance and reduce confusion as so many services are deployed on lyberservices.
+
+### Remove the Solr GET operation
+
+The `to_solr` method currently _queries_ Solr while it's building the Solr document. This adds an additional external service to the pipeline that might be replaced with data already in the ActiveFedora object.
