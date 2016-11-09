@@ -46,26 +46,26 @@ There are ActiveMQ dashboards available at `/activemqweb/` and `/hawtio/`.
 
 #### Gems
 
-These are some of the notable gems in the stack (versions correct as of 11/1/16):
+These are some of the notable gems in the stack (versions correct as of 11/9/16):
 
-- [`dor-services`](https://github.com/sul-dlss/dor-services) (5.12.0, the latest is 5.14.0):
+- [`dor-services`](https://github.com/sul-dlss/dor-services) (5.14.2, the latest):
   - This holds all the application logic for converting a DOR object into a Solr document
-- [`dor-workflow-service`](https://github.com/sul-dlss/dor-workflow-service) (2.0.1, the latest is 2.1.0):
+- [`dor-workflow-service`](https://github.com/sul-dlss/dor-workflow-service) (2.1.0, the latest):
   - Used by `dor-services` to get information about the workflows datastream
   - This is the API to our Workflow Service HTTP API
-- [`ActiveFedora`](https://github.com/projecthydra/active_fedora) (6.8.0, the latest on 6.x but the current version is 11.0.1):
+- [`ActiveFedora`](https://github.com/projecthydra/active_fedora) (8.2.1, the latest for the Fedora 3 releases):
   - Used by `dor-services` to do CRUD operations on Fedora objects
   - This is the ActiveRecord-like API to objects stored in Fedora
-- [`rubydora`](https://github.com/projecthydra/rubydora) (1.9.0, the latest is 1.9.0):
+- [`rubydora`](https://github.com/projecthydra/rubydora) (1.9.0, the latest):
   - Used by `ActiveFedora`
   - This is the API to Fedora's HTTP API -- Fedora v3 only
 - [`RSolr`](https://github.com/rsolr/rsolr) (1.1.2, the latest is 1.1.2 but 2.x is in pre-release):
   - Used by `dor-services`, `ActiveFedora` to query and index Solr documents
   - This is the API to Solr's HTTP API
-- [`rest-client`](https://github.com/rest-client/rest-client) (2.0.0, the latest in 2.0.0):
+- [`rest-client`](https://github.com/rest-client/rest-client) (2.0.0, the latest):
   - Used by several gems for HTTP request/response processing
   - This is an HTTP client gem
-- [`rails`](https://github.com/rails/rails) (4.2.7.1, the latest is 5.0.0.1):
+- [`rails`](https://github.com/rails/rails) (5.0.0.1, the latest):
   - The webapp platform
 
 #### External services
