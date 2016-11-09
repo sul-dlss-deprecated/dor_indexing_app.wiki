@@ -47,6 +47,6 @@ It does two checks:
 1. Fedora connectivity (establishes a connection to verify it can connect, then loads the profile for the repository).
 2. Solr connectivity (establishes a connection and pings the `admin/ping` route)
 
-## Performance
+### Performance
 
 Monitoring performance is TBD
