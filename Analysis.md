@@ -1,3 +1,17 @@
-Page for analysis outcomes from New Relic and whatnot
+## Tools
 
-TBD
+We're primarily using [New Relic](http://newrelic.com) for performance analysis.
+
+New Relic Free offers:
+
+- Request time metrics over time (ms-per-request)
+- Throughput metrics over time (requests-per-min)
+- Network-level summary metrics for external services called within a request (e.g., HTTP traffic)
+- A performance index metric over time ([Apdex score](https://docs.newrelic.com/docs/apm/new-relic-apm/apdex/apdex-measuring-user-satisfaction))
+- Error rates
+
+New Relic Pro offers:
+
+- Method-level metrics
+- Isolating specific [slow transactions](https://docs.newrelic.com/docs/apm/transactions/transaction-traces/viewing-transaction-traces) and seeing code traces
+- Creating events for custom metrics
