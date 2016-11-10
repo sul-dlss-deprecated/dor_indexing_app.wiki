@@ -6,7 +6,7 @@ A majority of the objects being fetched from `/dor/reindex/:pid` are actually `D
 
 ### Cache `Dor::Collection` and `Dor::AdminPolicyObject`
 
-We may also want to cache collection and APO titles since they are looked up for every object. One complication is that these titles may change so, for example, the TTLs would need to be short.
+We may also want to cache collection and APO titles since they are looked up for every object -- see [this issue](https://github.com/sul-dlss/dor-services/issues/208). One complication is that these titles may change so, for example, the TTLs would need to be short.
 
 ### Reuse connections for Fedora HTTP client
 
