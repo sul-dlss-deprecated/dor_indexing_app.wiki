@@ -18,3 +18,5 @@ We also have some metrics from our own logging:
 
 - Time spent in `Dor.load_instance` (ms)
 - Time spent in `.to_solr` (ms)
+
+We also have system-level metrics for memory, swap, and CPU usage. Our production machines are 16x16GB.
