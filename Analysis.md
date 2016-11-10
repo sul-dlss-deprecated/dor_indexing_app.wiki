@@ -15,3 +15,8 @@ New Relic Pro offers:
 - Method-level metrics
 - Isolating specific [slow transactions](https://docs.newrelic.com/docs/apm/transactions/transaction-traces/viewing-transaction-traces) and seeing code traces
 - Creating events for custom metrics
+
+We also have some metrics from our own logging:
+
+- Time spent in `Dor.load_instance` (ms)
+- Time spent in `.to_solr` (ms)
