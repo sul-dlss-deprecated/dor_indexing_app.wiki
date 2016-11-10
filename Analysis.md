@@ -12,6 +12,7 @@ New Relic offers a dashboard with many metrics:
 - Method-level metrics
 - Isolating specific [slow transactions](https://docs.newrelic.com/docs/apm/transactions/transaction-traces/viewing-transaction-traces) and seeing code traces
 - Creating events for [custom metrics](https://docs.newrelic.com/docs/agents/ruby-agent/features/ruby-custom-metrics)
+- Ruby VM memory usage
 
 We also have some metrics from our own logging:
 
