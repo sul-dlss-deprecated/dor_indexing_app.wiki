@@ -50,7 +50,7 @@ There are ActiveMQ dashboards available at `/activemqweb/` and `/hawtio/`.
 
 #### Gems
 
-These are some of the notable gems in the stack (versions correct as of 11/9/16):
+These are some of the notable gems in the stack (versions listed here are correct as of 11/9/16 -- see [`Gemfile.lock`](https://github.com/sul-dlss/dor_indexing_app/blob/master/Gemfile.lock) for current ones):
 
 - [`dor-services`](https://github.com/sul-dlss/dor-services) (5.14.2, the latest):
   - This holds all the application logic for converting a DOR object into a Solr document
