@@ -44,7 +44,7 @@ Note that we have two ActiveMQ brokers running (and "a" and a "b" node) and they
 failover:(tcp://mqhost1,tcp://mqhost2)?timeout=5000
 ```
 
-There are ActiveMQ dashboards available at `/activemqweb/` and `/hawtio/`.
+There are ActiveMQ dashboards available at `/activemqweb/` and `/hawtio/`, and dor-indexing-app has a `/dor/queue_size` route that will return the current incoming queue size.
 
 ### Stack
 
