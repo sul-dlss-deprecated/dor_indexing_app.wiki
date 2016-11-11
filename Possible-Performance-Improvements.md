@@ -37,3 +37,7 @@ The Ruby 2.3.x releases have performance improvements over the 2.2.x line that w
 ### Cache XSLT objects
 
 The `generate_dublin_core` method parses the XSLT [for every indexing request](https://github.com/sul-dlss/dor-services/blob/master/lib/dor/models/describable.rb#L48). We could cache that XSLT object and reuse it. One complication is whether that `.transform` method is thread-safe.
+
+### Simplify implementation of slow methods
+
+Our performance analysis shows slow performance of some methods beyond network latency, such as `generate_dublin_core`. We could identify these slow methods and simplify and/or improve their implementation.
