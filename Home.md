@@ -1,4 +1,4 @@
-The `dor_indexing_app` is the primary API for indexing DOR objects into the DOR Index in the Solr cloud. Its purpose is to keep data consistent between DOR objects and the Solr index via an automated pipeline.
+The `dor_indexing_app` is the primary API for indexing DOR objects into the DOR Index in the Solr cloud. Its purpose is to keep data consistent between DOR objects and the Solr index via an automated pipeline. Its challenges are to ensure that _all_ DOR objects can be indexed (i.e., handling unexpected data problems) and to keep the latency down and throughput up.
 
 ### Architecture
 
