@@ -1,16 +1,18 @@
 This page contains a list of **DRAFT** recommendation for development we could do to improve performance and/or stability. They are currently _**NOT IN ANY ORDER**_, and our goal is to use them to prompt discussion and keep track of any brainstorming we do. Note that they are all dependent on implementing monitoring, as we want to establish a baseline before we deploy any improvements.
 
+Our analyses are [here](https://github.com/sul-dlss/dor_indexing_app/issues/67).
+
 ### Cache `Dor::Workflow` objects
 
 A majority of the objects being fetched from `/dor/reindex/:pid` are actually `Dor::Workflow` objects which very rarely change. We could cache these within the `Dor.load_instance` method in dor-services. One complication is that Passenger respawns threads so we would need to use some kind of shared caching strategy.
 
 ### Cache `Dor::Collection` and `Dor::AdminPolicyObject`
 
-We may also want to cache collection and APO titles since they are looked up for every object -- see [this issue](https://github.com/sul-dlss/dor-services/issues/208). One complication is that these titles may change so, for example, the TTLs would need to be short.
+We may also want to cache collections and APOs since they are looked up for every object -- see [this issue](https://github.com/sul-dlss/dor-services/issues/208). In the context of `to_solr`, only the title information is extracted from the object. One complication is that these titles may change so, for example, the TTLs would need to be short.
 
 ### Reuse connections for Fedora HTTP client
 
-We have ~30+ requests to Fedora for *each* `/dor/reindex/:pid` transaction, but we are not using "Keep-Alive" connections to Fedora (need to double check this in `rubydora`). We could implement to persistent connections and connection caching.
+We have many requests to Fedora for *each* `/dor/reindex/:pid` transaction, but we are not using "Keep-Alive" connections to Fedora (need to double check this in `rubydora`). We could implement to persistent connections and connection caching.
 
 ### Replace reindexing code in Argo to call dor_indexing_app
 
