@@ -33,3 +33,7 @@ The `to_solr` method currently _queries_ Solr while it's building the Solr docum
 ### Upgrade VMs to Ruby 2.3.x
 
 The Ruby 2.3.x releases have performance improvements over the 2.2.x line that we've got deployed currently.
+
+### Cache XSLT objects
+
+The `generate_dublin_core` method parses the XSLT [for every indexing request](https://github.com/sul-dlss/dor-services/blob/master/lib/dor/models/describable.rb#L48). We could cache that XSLT object and reuse it. One complication is whether that `.transform` method is thread-safe.
