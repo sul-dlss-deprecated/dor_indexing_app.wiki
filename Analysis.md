@@ -1,6 +1,6 @@
 ## Results
 
-TBD
+See this [issue](https://github.com/sul-dlss/dor_indexing_app/issues/67)
 
 ## Tools
 
