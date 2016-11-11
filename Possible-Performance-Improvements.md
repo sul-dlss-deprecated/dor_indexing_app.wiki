@@ -4,7 +4,7 @@ Our analyses are [here](https://github.com/sul-dlss/dor_indexing_app/issues/67).
 
 ### Cache `Dor::Workflow` objects
 
-A majority of the objects being fetched from `/dor/reindex/:pid` are actually `Dor::Workflow` objects which very rarely change. We could cache these within the `Dor.load_instance` method in dor-services. One complication is that Passenger respawns threads so we would need to use some kind of shared caching strategy.
+A majority of the objects being fetched from `/dor/reindex/:pid` are actually `Dor::Workflow` objects which very rarely change. We could cache these within the `Dor.load_instance` method in dor-services. One complication is that Passenger respawns threads so we would need to use some kind of shared caching strategy, such as `ActiveSupport::Cache::FileStore` or `ActiveSupport::Cache::MemCacheStore`.
 
 ### Cache `Dor::Collection` and `Dor::AdminPolicyObject`
 
