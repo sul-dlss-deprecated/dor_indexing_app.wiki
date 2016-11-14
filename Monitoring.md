@@ -14,9 +14,7 @@ For `dor_indexing_app`, however, we need to do app-level monitoring on the DOR S
 
 ### DOR
 
-As of 11/8, there's only system-level monitoring (e.g., free disk space) for Fedora.
-
-The [blocking problem](https://github.com/sul-dlss/devops-concerns/issues/133) is Nagios support for certificates.
+There's both application-level and system-level monitoring (e.g., free disk space) for Fedora.
 
 ### Workflow Service
 
