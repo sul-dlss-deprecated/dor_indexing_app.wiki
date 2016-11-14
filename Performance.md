@@ -1,5 +1,9 @@
 This page consists of various notes we've collected from various cursory performance analyses.
 
+### Targets
+
+We'd like to be able to reindex all objects in 3 days. That's about 275 requests-per-minute sustained, assuming 1.2M objects (which is what we have in production today). A single collection shouldn't take longer than a day.
+
 ### New Relic
 
 We have New Relic performance metrics enabled in stage and production. Visit the [dashboard analytics](https://rpm.newrelic.com/accounts/907124/applications/28085318). Briefly, it shows heavy traffic between dor-indexing-app and Fedora, and that the average reindex request takes about 9 seconds. Our New Relic subscription level limits our analytics to traffic within the last day.
