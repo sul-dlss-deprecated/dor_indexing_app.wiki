@@ -30,11 +30,11 @@ This may improve performance and reduce confusion as so many services are deploy
 
 The `to_solr` method currently _queries_ Solr while it's building the Solr document (need to verify exactly where it makes the query). This adds an additional external service to the pipeline that might be replaced with data already in the ActiveFedora object.
 
-### Upgrade VMs to Ruby 2.3.x
+### ✔️ Upgrade VMs to Ruby 2.3.x
 
 The Ruby 2.3.x releases have performance improvements over the 2.2.x line that we've got deployed currently.
 
-### Cache XSLT objects
+### ✔️ Cache XSLT objects
 
 The `generate_dublin_core` method parses the XSLT [for every indexing request](https://github.com/sul-dlss/dor-services/blob/master/lib/dor/models/describable.rb#L48). We could cache that XSLT object and reuse it. One complication is whether that `.transform` method is thread-safe.
 
