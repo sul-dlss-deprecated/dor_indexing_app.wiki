@@ -53,3 +53,7 @@ We are not utilizing our system (CPU) resources fully. We can change our concurr
 ### Improve disk read/write performance on DOR production
 
 We might be able to use higher performance NAS hardware for the DOR `/data` NFS mount.
+
+### Improve Workflow Service's Oracle instance performance
+
+The workflow service hammers the Oracle server and we might be able to improve performance though configuration and/or application changes.
