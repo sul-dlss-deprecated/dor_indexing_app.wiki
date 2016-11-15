@@ -41,3 +41,7 @@ The `generate_dublin_core` method parses the XSLT [for every indexing request](h
 ### Simplify implementation of slow methods
 
 Our performance analysis shows slow performance of some methods beyond network latency, such as `generate_dublin_core`. We could identify these slow methods and simplify and/or improve their implementation.
+
+### Reuse the certificate store
+
+`OpenSSL::X509::Store#set_default_paths` is a time consuming operation that's called for every HTTP request. We might be able to reuse the certificate store without having to rebuild it each time.
