@@ -1,5 +1,7 @@
 This page consists of various notes we've collected from various cursory performance analyses.
 
+See the performance analysis [ticket](https://github.com/sul-dlss/dor_indexing_app/issues/67)
+
 ### Targets
 
 We'd like to be able to reindex all objects in 3 days. That's about 275 requests-per-minute sustained, assuming 1.2M objects (which is what we have in production today). A single collection shouldn't take longer than a day.
