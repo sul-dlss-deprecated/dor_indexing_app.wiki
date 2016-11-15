@@ -1,6 +1,12 @@
 ## Results
 
-See this [issue](https://github.com/sul-dlss/dor_indexing_app/issues/67)
+The summary is that:
+
+- We're spending most of our time in the `to_solr` method running application logic
+- We're making a lot of requests to Fedora which causes about a third of the time to be idle
+- Our throughput, which is dependent on the average response time and the concurrency configured, was last measured at ~200 rpm.
+
+See this [issue](https://github.com/sul-dlss/dor_indexing_app/issues/67) for details.
 
 ## Tools
 
