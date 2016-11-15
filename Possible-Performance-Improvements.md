@@ -45,3 +45,7 @@ Our performance analysis shows slow performance of some methods beyond network l
 ### Reuse the certificate store
 
 `OpenSSL::X509::Store#set_default_paths` is a time consuming operation that's called for every HTTP request. We might be able to reuse the certificate store without having to rebuild it each time.
+
+### ✔️ Reconfigure our concurrency configuration to improve throughput
+
+We are not utilizing our system (CPU) resources fully. We can change our concurrent configuration to better utilize them.
