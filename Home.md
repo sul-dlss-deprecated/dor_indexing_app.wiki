@@ -50,26 +50,26 @@ There are ActiveMQ dashboards available at `/activemqweb/` and `/hawtio/`, and d
 
 #### Gems
 
-These are some of the notable gems in the stack (versions listed here are correct as of 11/9/16 -- see [`Gemfile.lock`](https://github.com/sul-dlss/dor_indexing_app/blob/master/Gemfile.lock) for current ones):
+These are some of the notable gems in the stack (versions are in [`Gemfile.lock`](https://github.com/sul-dlss/dor_indexing_app/blob/master/Gemfile.lock)):
 
-- [`dor-services`](https://github.com/sul-dlss/dor-services) (5.14.2, the latest):
+- [`dor-services`](https://github.com/sul-dlss/dor-services):
   - This holds all the application logic for converting a DOR object into a Solr document
-- [`dor-workflow-service`](https://github.com/sul-dlss/dor-workflow-service) (2.1.0, the latest):
+- [`dor-workflow-service`](https://github.com/sul-dlss/dor-workflow-service):
   - Used by `dor-services` to get information about the workflows datastream
   - This is the API to our Workflow Service HTTP API
-- [`ActiveFedora`](https://github.com/projecthydra/active_fedora) (8.2.1, the latest for the Fedora 3 releases):
+- [`ActiveFedora`](https://github.com/projecthydra/active_fedora) (on the 8.x branch, the latest for the Fedora 3 releases):
   - Used by `dor-services` to do CRUD operations on Fedora objects
   - This is the ActiveRecord-like API to objects stored in Fedora
-- [`rubydora`](https://github.com/projecthydra/rubydora) (1.9.0, the latest):
+- [`rubydora`](https://github.com/projecthydra/rubydora):
   - Used by `ActiveFedora`
   - This is the API to Fedora's HTTP API -- Fedora v3 only
-- [`RSolr`](https://github.com/rsolr/rsolr) (1.1.2, the latest is 1.1.2 but 2.x is in pre-release):
+- [`RSolr`](https://github.com/rsolr/rsolr):
   - Used by `dor-services`, `ActiveFedora` to query and index Solr documents
   - This is the API to Solr's HTTP API
-- [`rest-client`](https://github.com/rest-client/rest-client) (2.0.0, the latest):
+- [`rest-client`](https://github.com/rest-client/rest-client):
   - Used by several gems for HTTP request/response processing
   - This is an HTTP client gem
-- [`rails`](https://github.com/rails/rails) (5.0.0.1, the latest):
+- [`rails`](https://github.com/rails/rails:
   - The webapp platform
 
 #### External services
