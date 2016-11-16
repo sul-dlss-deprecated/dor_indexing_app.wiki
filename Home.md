@@ -69,7 +69,7 @@ These are some of the notable gems in the stack (versions are in [`Gemfile.lock`
 - [`rest-client`](https://github.com/rest-client/rest-client):
   - Used by several gems for HTTP request/response processing
   - This is an HTTP client gem
-- [`rails`](https://github.com/rails/rails:
+- [`rails`](https://github.com/rails/rails):
   - The webapp platform
 
 #### External services
