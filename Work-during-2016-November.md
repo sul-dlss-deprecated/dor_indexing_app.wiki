@@ -40,7 +40,7 @@ During November 2016 we did a lot of work on `dor_indexing_app` and its associat
   - Upgrade to Rails 5
 
 - Argo
-  - Delegate reindexing from internally to dor-indexing-app
+  - Delegate reindexing from internals to dor-indexing-app services
   - Remove dead unused `/dor` routes and associated code
 
 - DOR (Fedora)
