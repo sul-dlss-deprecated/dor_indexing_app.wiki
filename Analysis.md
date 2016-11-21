@@ -298,7 +298,7 @@ GET /workflow/dor/objects/druid:hs309xt0215/lifecycle HTTP/1.1" 200 122
 In production, over the last 2 days (11/1-2), we're seeing the following average throughput:
 
 - `fedora.apim.update` is getting ~500 messages/hour on the "a" ActiveMQ node. These are all forwarded to the reindexing queue -- specifically, the `VirtualTopic.${headers.DorHost}.object.changed` topic.
-- `fedora.apim.access` is getting ~16,000 messages/hour on the "a" ActiveMQ node. These are all dropped as they are enqueued but not consumed (is that correct?).
+- `fedora.apim.access` is getting ~16,000 messages/hour on the "a" ActiveMQ node. These are all dropped as they are enqueued but not consumed. As of 11/19/16, we've disabled these messages.
 
 ### ActiveMQ traffic from Workflow service
 
