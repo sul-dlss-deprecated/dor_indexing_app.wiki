@@ -48,6 +48,7 @@ During November 2016 we did a lot of work on `dor_indexing_app` and its associat
 
 - Workflow Service
   - Direct monitoring
+  - Change performance configuration of Oracle database server
   - PENDING: Isolate services onto its own VMs
 
 - ActiveMQ
