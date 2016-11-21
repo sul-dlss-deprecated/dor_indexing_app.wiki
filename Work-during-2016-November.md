@@ -25,6 +25,10 @@ During November 2016 we did a lot of work on `dor_indexing_app` and its associat
   - Reduce query traffic to Solr cloud
   - PENDING: Cache the Fedora client certificate store to avoid unnecessary reinitialization
 
+- DOR (Fedora)
+  - Removed traffic from `fedora.apim.access` messaging (unused but was high volume)
+  - PENDING: Upgrade NFS storage appliance
+
 ## Stability
 
 - `dor_indexing_app`
@@ -44,7 +48,6 @@ During November 2016 we did a lot of work on `dor_indexing_app` and its associat
   - Remove dead unused `/dor` routes and associated code
 
 - DOR (Fedora)
-  - Removed traffic from `fedora.apim.access` messaging (unused but was high volume)
   - Direct monitoring
 
 - Workflow Service
