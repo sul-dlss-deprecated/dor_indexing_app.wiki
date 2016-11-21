@@ -16,6 +16,7 @@ During November 2016 we did a lot of work on `dor_indexing_app` and its associat
   - Tuned concurrency parameters between ActiveMQ and reindexer
   - Using New Relic for performance analysis and instrumentation
   - Added instrumentation metrics to indexing logs
+  - Reduce query traffic to Solr cloud
 
 - `dor-services`
   - Reduced redundant calls to the workflow services
