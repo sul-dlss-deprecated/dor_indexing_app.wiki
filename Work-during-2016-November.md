@@ -27,17 +27,17 @@ During November 2016 we did a lot of work on `dor_indexing_app` and its associat
 
 ## Stability
 
+- `dor_indexing_app`
+  - Full stack monitoring (Fedora, Workflow Service, Sul-Solr, SulMQ)
+  - OkComputer-based monitoring
+  - Clarified and documented API, deprecate GET routes
+  - Upgrade to Rails 5, and use Honeybadger
+
 - `dor-services`
   - Refactored model hierarchy and upgraded ActiveFedora to 8.x
   - Use `identityMetadata` as authoritative model definition
   - Rely more on `stanford-mods` for metadata extraction
   - Removed unused and unmaintained code
-
-- `dor_indexing_app`
-  - Full stack monitoring (Fedora, Workflow Service, Sul-Solr, SulMQ)
-  - OkComputer-based monitoring
-  - Clarified and documented API, deprecate GET routes
-  - Upgrade to Rails 5
 
 - Argo
   - Delegate reindexing from internals to dor-indexing-app services
