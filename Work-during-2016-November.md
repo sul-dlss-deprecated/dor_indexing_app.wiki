@@ -12,17 +12,17 @@ During November 2016 we did a lot of work on `dor_indexing_app` and its associat
 ## Performance
 
 - `dor_indexing_app`
-  - Added third node to cluster
+  - Added third node to cluster to improve thoughput
   - Tuned concurrency parameters between ActiveMQ and reindexer
-  - Using New Relic for performance analysis and instrumentation
+  - Installed New Relic for performance analysis and instrumentation
   - Added instrumentation metrics to indexing logs
-  - Reduce query traffic to Solr cloud
 
 - `dor-services`
   - Reduced redundant calls to the workflow services
   - Refactored to avoid unnecessary calls to retrieve collection information
   - Parse XSLT scripts only once, rather than on every request
   - Avoid unnecessary reload of collection objects
+  - Reduce query traffic to Solr cloud
   - PENDING: Cache the Fedora client certificate store to avoid unnecessary reinitialization
 
 ## Stability
