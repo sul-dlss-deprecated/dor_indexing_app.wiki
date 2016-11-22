@@ -38,4 +38,4 @@ There's also a log file check to detect an old timestamp on the `log/indexing.lo
 
 ### Performance
 
-Monitoring performance is TBD
+Monitoring performance is via New Relic.
