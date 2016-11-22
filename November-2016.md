@@ -16,6 +16,7 @@ During November 2016 we did a lot of work on `dor_indexing_app` and its associat
   - Tuned concurrency parameters between ActiveMQ and reindexer
   - Installed New Relic for performance analysis and instrumentation
   - Added instrumentation metrics to indexing logs
+  - PENDING: Upgrade VM performance by rehosting on faster boxes
 
 - `dor-services`
   - Reduced redundant calls to the workflow services
@@ -28,6 +29,7 @@ During November 2016 we did a lot of work on `dor_indexing_app` and its associat
 - DOR (Fedora)
   - Removed traffic from `fedora.apim.access` messaging (unused but was high volume)
   - PENDING: Upgrade NFS storage appliance
+  - PENDING: Upgrade VM performance by rehosting on faster box
 
 ## Stability
 
