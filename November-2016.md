@@ -24,7 +24,7 @@ During November 2016 we did a lot of work on `dor_indexing_app` and its associat
   - Parse XSLT scripts only once, rather than on every request
   - Avoid unnecessary reload of collection objects
   - Reduce query traffic to Solr cloud
-  - PENDING: Cache the Fedora client certificate store to avoid unnecessary reinitialization
+  - Cache the Fedora client certificate store to avoid unnecessary reinitialization
 
 - DOR (Fedora)
   - Removed traffic from `fedora.apim.access` messaging (unused but was high volume)
