@@ -3,7 +3,7 @@ During November 2016 we did a lot of work on `dor_indexing_app` and its associat
 ## Summary
 
 - Improved performance by ~50% (latency when from 11s to 6s per request)
-- Improved throughput -- target of 3 days for full reindex (at ~2.5 days with 350 rpm)
+- Improved throughput -- target of 3 days for full reindex (at ~2.5 days with 350 rpm sustained)
 - Implemented performance instrumentation via New Relic PRO
 - Performed [detailed analysis](https://github.com/sul-dlss/dor_indexing_app/wiki/Analysis) and exposed bottlenecks in code and systems during realistic workloads
 - Improved stability and [documentation](https://github.com/sul-dlss/dor_indexing_app/wiki/Home) of pipeline and systems
@@ -16,7 +16,7 @@ During November 2016 we did a lot of work on `dor_indexing_app` and its associat
   - Tuned concurrency parameters between ActiveMQ and reindexer
   - Installed New Relic for performance analysis and instrumentation
   - Added instrumentation metrics to indexing logs
-  - PENDING: Upgrade VM performance by rehosting on faster boxes
+  - Upgrade VM performance by rehosting on faster boxes
 
 - `dor-services`
   - Reduced redundant calls to the workflow services
@@ -59,4 +59,4 @@ During November 2016 we did a lot of work on `dor_indexing_app` and its associat
 
 - ActiveMQ
   - Direct monitoring
-  - Continual reindexing of oldest content when idle
+  - Background reindexing when idle -- takes ~3 days for 1.2M objects using this method
