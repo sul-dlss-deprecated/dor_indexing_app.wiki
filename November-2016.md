@@ -60,3 +60,8 @@ During November 2016 we did a lot of work on `dor_indexing_app` and its associat
 - ActiveMQ
   - Direct monitoring
   - Background reindexing when idle -- takes ~3 days for 1.2M objects using this method
+
+## Current bottlenecks
+
+- ~70% of the time in the `to_solr` method running application logic
+- ~30% of the time is spent in external services to DOR, Solr, and Workflow, in that order
