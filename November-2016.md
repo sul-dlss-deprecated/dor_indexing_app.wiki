@@ -65,3 +65,4 @@ During November 2016 we did a lot of work on `dor_indexing_app` and its associat
 
 - ~70% of the time in the `to_solr` method running application logic
 - ~30% of the time is spent in external services to DOR, Solr, and Workflow, in that order
+- Sensitive to VM CPU availability and DOR performance
