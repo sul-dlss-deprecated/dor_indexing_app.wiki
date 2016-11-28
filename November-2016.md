@@ -4,7 +4,7 @@ During November 2016 we did a lot of work on `dor_indexing_app` and its associat
 
 - Improved performance by ~70% in latency, went from ~11s to ~3s per request
 - Improved throughput -- target of 3 days for full reindex (at ~2.5 days with 350 rpm sustained)
-- Implemented performance instrumentation via New Relic PRO
+- Implemented performance instrumentation via New Relic
 - Performed [detailed analysis](https://github.com/sul-dlss/dor_indexing_app/wiki/Analysis) and exposed bottlenecks in code and systems during realistic workloads
 - Improved stability and [documentation](https://github.com/sul-dlss/dor_indexing_app/wiki/Home) of pipeline and systems
 - Implemented [monitoring of all systems](https://github.com/sul-dlss/dor_indexing_app/wiki/Monitoring)
