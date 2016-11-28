@@ -1,0 +1,1 @@
+The easiest way to bulk reindex is to use ActiveMQ to batch all the druids that you'd like to reindex. There is a `pids_to_reindex` folder in SULMQ's folders. You need only copy a file that contains a list of druids (fully qualified like `druid:aa111bb2222`) into the folder. The message broker will pick up that file and remove it after it enqueues all of the messages for it.
