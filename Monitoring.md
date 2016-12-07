@@ -1,26 +1,3 @@
-We have the following systems that need monitoring. Note that we also want some support for monitoring performance and throughput.
-
-### SulMQ
-
-As of 11/8, there's system-level monitoring and app-level for the homepage ("`/`"). 
-
-We'd like [better app-level monitoring](https://github.com/sul-dlss/devops-concerns/issues/130) endpoints, including flow/throughput monitoring.
-
-### SulSolr
-
-As of 11/8, there's system-level and app-level monitoring for the Sul Solr Cloud -- there's a `_healthcheck` core that we do a ping on.
-
-For `dor_indexing_app`, however, we need to do app-level monitoring on the DOR Solr core (see below).
-
-### DOR
-
-There's both application-level and system-level monitoring (e.g., free disk space) for Fedora.
-
-### Workflow Service
-
-As of 11/8, there's a workflow queue query we send via old nagios for monitoring.
-
-We have an [open issue](https://github.com/sul-dlss/devops-concerns/issues/141) to review the intent of the app-level monitoring.
 
 ### `dor_indexing_app`
 
